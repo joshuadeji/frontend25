@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In Form</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #231e2d;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .outer-box {
+      width: 360px;  
+      height: 600px;  
+      border-radius: 12px;
+      background: linear-gradient(to bottom, #7d3cff 50%, #ffffff 50%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+    }
+
+    .content {
+      background: #fff;
+      border-radius: 8px;
+      width: 300px;
+      height: 500px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+     
+    }
+
+    .form-body {
+      padding: 15px;
+    }
+
+    .form-body h1 {
+      color: #7d3cff; 
+      margin-bottom: 10px;
+    }
+
+    .form-body input[type="text"],
+    .form-body input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+    .checkbox-container {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      margin: 5px 0 15px 0;
+    }
+
+    .checkbox-container input {
+      margin-right: 6px;
+    }
+
+    .form-body button {
+      width: 80%;
+      padding: 12px;
+      border-radius: 15px;
+      font-weight: bold;
+      display: block;
+      margin: 10px auto;
+      border: none;
+      cursor: pointer;
+    }
+
+    .form-body .purple-btn {
+      background: #05f4c8;
+      color: white;
+    }
+
+    .form-body .gray-btn {
+      background: #bfbfbf;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="outer-box">
+    <div class="content">
+      <div class="form-body">
+        <form>
+
+          <h1>Sign in</h1>
+
+          <p>You know how much a squirrel misses his nuts? Yep, that's how much we missed you.</p>
+          <p><strong>Welcome Back.</strong></p>
+
+          <input type="text" placeholder="Username or Email address" required>
+          <input type="password" placeholder="Password" required> 
+
+          <div class="checkbox-container">
+            <input type="checkbox" id="stay">
+            <label for="stay">Stay signed in for longer</label>
+          </div>
+
+          <button type="submit" class="purple-btn">Sign into your account</button>
+          <button type="button" class="gray-btn">Continue with Envato</button>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

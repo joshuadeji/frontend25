@@ -1,0 +1,56 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(44, 167, 207);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.navbar .logo{
+    width: 70px;
+    height: 70px;
+    background-color: red;
+    padding: 10px;
+    border-radius: 100%;
+}
+
+.navbar .logo img{
+    width: 100%;
+    height: 100%;
+    border-radius: 100%;
+}
+
+.navbar .nav-links{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar .cta-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar .cta-section button{
+    border: none;
+    background-color: transparent;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.navbar .cta-section button:first-child{
+    border: 2px solid red;
+    color: red;
+}
+.navbar .cta-section button:last-child{
+    color: white;
+    background-color: red;
+}
+

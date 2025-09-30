@@ -1,0 +1,137 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile Card</title>
+
+  <!-- Google Font + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #c026d3;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .profile-card {
+      width: 330px;
+      background: #fff;
+      border-radius: 15px;
+      padding: 60px 30px 30px;
+      position: relative;
+      text-align: center;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .profile-picture {
+      position: absolute;
+      top: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 6px solid #fff;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7);
+    }
+    .profile-picture img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-name { font-size: 16px; 
+      font-weight: 700;
+       color: #5b21b6;
+        margin-top: 10px;
+       }
+    .profile-work { font-size: 14px; 
+      color: #6b7280;
+       margin-top: 5px;
+       }
+    .profile-location { font-size: 14px;
+       font-weight: 600; 
+       color: #334155;
+        margin-top: 8px;
+       }
+
+    .numbers {
+      display: flex;
+      justify-content: space-around;
+      margin: 30px 0;
+    }
+    .stat .num { font-size: 18px; font-weight: 700; }
+    .stat .label { font-size: 12px; color: #6b7280; }
+
+    .social-media {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .social {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: #f1f5f9;
+    }
+
+    .bottom-row {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+    .button {
+      border: none;
+      border-radius: 50px;
+      padding: 10px 25px;
+      font-weight: 500;
+    }
+    .message-button{ background: #2e6ab8; color: #ffffff; }
+    .follow-button { background-color: #c026d3; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <div class="profile-picture">
+      <img src="profilepic.png.png" alt="picture">
+    </div>
+
+    <div class="profile-name">Muhammed Erdem</div>
+    <div class="profile-work">Front-end Developer from <strong>Mesopotamia</strong></div>
+    <div class="profile-location"><i class="fa fa-location-dot"></i> Istanbul, Turkey</div>
+
+    <div class="numbers">
+      <div class="stat"><div class="num">1598</div><div class="label">Followers</div></div>
+      <div class="stat"><div class="num">65</div><div class="label">Following</div></div>
+      <div class="stat"><div class="num">123</div><div class="label">Articles</div></div>
+      <div class="stat"><div class="num">85</div><div class="label">Works</div></div>
+    </div>
+
+    <div class="social-media">
+      <div class="social"><i class="fab fa-facebook-f" style="color:#2563eb;"></i></div>
+      <div class="social"><i class="fab fa-twitter" style="color:#0ea5e9;"></i></div>
+      <div class="social"><i class="fab fa-instagram" style="color:#c026d3;"></i></div>
+      <div class="social"><i class="fab fa-behance" style="color:#1756f3;"></i></div>
+      <div class="social"><i class="fab fa-github"  style="color:#111827;"></i></div>
+    </div>
+
+    <div class="bottom-row">
+      <button class="button message-button">Message</button>
+      <button class="button follow-button">Follow</button>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
